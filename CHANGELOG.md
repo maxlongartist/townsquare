@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.19.2](https://github.com/Spawnbroker/townsquare/compare/v2.19.1...v2.19.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* keep demon bluffs in their selected slots ([#27](https://github.com/Spawnbroker/townsquare/issues/27)) ([3677a04](https://github.com/Spawnbroker/townsquare/commit/3677a04eddee7b2fce763d10cf315bdc9cc37e61))
+
 ## [2.19.1](https://github.com/Spawnbroker/townsquare/compare/v2.19.0...v2.19.1) (2026-12-18)
 
 
